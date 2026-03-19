@@ -1,0 +1,3 @@
+# This folder stores daily session logs (JSON).
+# Log files are git-ignored to protect customer data.
+# Format: log_YYYY-MM-DD.json

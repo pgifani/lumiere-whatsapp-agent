@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-01-01",
+  "faqs": [
+    {
+      "id": "FAQ001",
+      "category": "Orders",
+      "question": "How do I place an order?",
+      "answer": "You can order directly through our website at www.lumiereandco.co.uk. Simply add items to your cart, choose your scent, and check out. You can also message us here on WhatsApp and we'll help you put together your order manually."
+    },
+    {
+      "id": "FAQ002",
+      "category": "Orders",
+      "question": "Can I change or cancel my order?",
+      "answer": "Orders can be changed or cancelled within 2 hours of placing them, as we begin packing quickly. After that window, we're unable to make changes. Please message us immediately if you need to amend anything."
+    },
+    {
+      "id": "FAQ003",
+      "category": "Shipping",
+      "question": "How long does delivery take?",
+      "answer": "UK Standard shipping takes 3–5 working days (£3.95, free over £40). UK Express is 1–2 working days (£6.95). Europe takes 5–10 working days (£9.95, free over £80). Worldwide is 7–14 working days (£14.95)."
+    },
+    {
+      "id": "FAQ004",
+      "category": "Shipping",
+      "question": "Do you ship internationally?",
+      "answer": "Yes! We ship to Europe and worldwide. European shipping is £9.95 (free over £80), and worldwide is £14.95. Please note that international customers may be responsible for any local customs or import duties."
+    },
+    {
+      "id": "FAQ005",
+      "category": "Shipping",
+      "question": "How do I track my order?",
+      "answer": "Once your order ships, you'll receive a confirmation email with a tracking number. You can track it directly on the Royal Mail or courier's website. If you haven't received a tracking email within 2 working days of ordering, please get in touch."
+    },
+    {
+      "id": "FAQ006",
+      "category": "Returns & Refunds",
+      "question": "What is your returns policy?",
+      "answer": "We accept returns on unused, unopened products within 14 days of delivery. Simply message us to arrange a return. Once we receive the item in its original condition, we'll issue a full refund within 5 working days. We're unable to accept returns on personalised or custom orders."
+    },
+    {
+      "id": "FAQ007",
+      "category": "Returns & Refunds",
+      "question": "My order arrived damaged. What should I do?",
+      "answer": "We're so sorry to hear that! Please send us a photo of the damaged item via WhatsApp or email within 48 hours of delivery. We'll arrange a replacement or full refund straight away — no need to return the damaged product."
+    },
+    {
+      "id": "FAQ008",
+      "category": "Products",
+      "question": "Are your candles vegan and cruelty-free?",
+      "answer": "Yes, absolutely. All Lumière & Co. products are 100% vegan and cruelty-free. We use natural soy wax, phthalate-free fragrance oils, and lead-free cotton wicks. No animal-derived ingredients, ever."
+    },
+    {
+      "id": "FAQ009",
+      "category": "Products",
+      "question": "How long do your candles burn?",
+      "answer": "Our small candle (100g) burns for 20–25 hours, the medium (220g) for 45–50 hours, and the large (400g) for 80–90 hours. For the best burn, always trim the wick to 5mm before each use and let the wax melt to the edges on the first burn."
+    },
+    {
+      "id": "FAQ010",
+      "category": "Products",
+      "question": "What scents do you offer?",
+      "answer": "Our current scent collection includes: Lemon & Thyme, Cedarwood & Amber, Fresh Linen, Rose & Oud, Eucalyptus & Mint, Vanilla Bean, Sea Salt & Driftwood, Bergamot & Neroli, Tobacco & Leather, Lavender & Chamomile, and Black Fig & Cassis. Not all scents are available in all product types — ask us about a specific product for scent availability."
+    },
+    {
+      "id": "FAQ011",
+      "category": "Products",
+      "question": "Are the candle jars reusable?",
+      "answer": "Yes! Our glass vessels are designed to be reused. Once your candle is finished, clean out the remaining wax with warm soapy water (or pop it in the freezer for 15 minutes and the wax will chip out cleanly). The jar makes a great pot for pens, cotton buds, or small plants."
+    },
+    {
+      "id": "FAQ012",
+      "category": "Products",
+      "question": "How do I use wax melts?",
+      "answer": "Break off one or two segments from the clamshell and place them in the top dish of a wax melt burner (either electric or with a tealight underneath). Each segment lasts approximately 6–8 hours. When the scent fades, let the wax cool and solidify, then pop it out and replace with a fresh piece."
+    },
+    {
+      "id": "FAQ013",
+      "category": "Products",
+      "question": "How do I make my reed diffuser last longer?",
+      "answer": "To extend the life of your diffuser, start with fewer reeds (3–4) and only flip them once or twice a week. The more reeds you use and the more frequently you flip them, the stronger — but shorter-lived — the fragrance. Keep it away from direct sunlight and drafts."
+    },
+    {
+      "id": "FAQ014",
+      "category": "Gifting",
+      "question": "Can I add a personalised message to a gift?",
+      "answer": "Yes! All gift sets include a free personalised message card. Just add your message in the 'Gift Note' field at checkout, or tell us here on WhatsApp if you're ordering manually. The message is handwritten on our branded card."
+    },
+    {
+      "id": "FAQ015",
+      "category": "Gifting",
+      "question": "Do you offer gift wrapping?",
+      "answer": "Gift sets already come in our signature gift box with tissue paper and ribbon at no extra cost. For the Ultimate Home Fragrance Set, you can add premium gift wrapping for an additional £5."
+    },
+    {
+      "id": "FAQ016",
+      "category": "Discounts",
+      "question": "Do you have any discount codes?",
+      "answer": "Yes! New customers can use WELCOME10 for 10% off their first order. If you're buying 3 or more candles, use BUNDLE20 for 20% off. We also run seasonal promotions on Instagram — follow us @lumiereandco to stay updated."
+    },
+    {
+      "id": "FAQ017",
+      "category": "Custom Orders",
+      "question": "Do you do custom or branded orders for businesses?",
+      "answer": "Yes, we love working with businesses! We offer custom labelling, bespoke scent blending, and branded vessels for corporate gifts, events, hotels, and retail. Minimum order is 20 units. Lead time is 2–3 weeks. Get in touch for a personalised quote."
+    },
+    {
+      "id": "FAQ018",
+      "category": "Custom Orders",
+      "question": "Can I create a custom scent blend?",
+      "answer": "Absolutely — this is one of our most popular custom order options. Our artisan will work with you to develop a signature scent. This is available on custom/bulk orders of 20+ units. Contact us via email or WhatsApp to start the conversation."
+    },
+    {
+      "id": "FAQ019",
+      "category": "Safety",
+      "question": "Are your candles safe to use around pets?",
+      "answer": "We use phthalate-free fragrance oils, but some essential oils and fragrances (especially eucalyptus, tea tree, and citrus) can be harmful to cats and dogs. We always recommend burning candles in a well-ventilated room and keeping them out of reach of animals. When in doubt, consult your vet."
+    },
+    {
+      "id": "FAQ020",
+      "category": "Safety",
+      "question": "What candle safety tips should I follow?",
+      "answer": "Always: trim the wick to 5mm before lighting, burn on a heat-resistant surface, keep away from draughts, and never leave a burning candle unattended. Never burn for more than 4 hours at a time. Keep away from children and pets. Stop using when 1cm of wax remains."
+    }
+  ]
+}

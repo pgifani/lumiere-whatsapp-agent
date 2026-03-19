@@ -1,0 +1,38 @@
+{
+  "currency": "GBP",
+  "last_updated": "2025-01-01",
+  "note": "All prices include VAT. Free UK standard shipping on orders over £40.",
+  "products": [
+    { "sku": "CAN-SM",        "name": "Small Candle (100g)",              "price": 12.00 },
+    { "sku": "CAN-MD",        "name": "Medium Candle (220g)",             "price": 22.00 },
+    { "sku": "CAN-LG",        "name": "Large Candle (400g)",              "price": 38.00 },
+    { "sku": "DIFF-100",      "name": "Reed Diffuser (100ml)",            "price": 18.00 },
+    { "sku": "DIFF-200",      "name": "Reed Diffuser (200ml)",            "price": 30.00 },
+    { "sku": "SPRAY-100",     "name": "Room & Linen Spray (100ml)",       "price": 14.00 },
+    { "sku": "MELT-CLM",      "name": "Wax Melt Clamshell (50g)",         "price": 6.00  },
+    { "sku": "GIFT-DUO",      "name": "Duo Candle Gift Set",              "price": 32.00 },
+    { "sku": "GIFT-TRIO",     "name": "Trio Luxury Gift Set",             "price": 52.00 },
+    { "sku": "GIFT-ULTIMATE", "name": "Ultimate Home Fragrance Set",      "price": 85.00 }
+  ],
+  "shipping": {
+    "uk_standard": { "label": "UK Standard (3–5 working days)",  "cost": 3.95, "free_over": 40.00 },
+    "uk_express":  { "label": "UK Express (1–2 working days)",   "cost": 6.95, "free_over": null  },
+    "europe":      { "label": "Europe (5–10 working days)",      "cost": 9.95, "free_over": 80.00 },
+    "worldwide":   { "label": "Worldwide (7–14 working days)",   "cost": 14.95,"free_over": null  }
+  },
+  "discounts": [
+    { "code": "WELCOME10", "type": "percentage", "value": 10, "description": "10% off first order", "min_spend": 0    },
+    { "code": "BUNDLE20",  "type": "percentage", "value": 20, "description": "20% off 3+ candles", "min_quantity": 3 },
+    { "code": "FREESHIP",  "type": "free_shipping", "value": 0, "description": "Free standard shipping", "min_spend": 0 }
+  ],
+  "custom_orders": {
+    "minimum_quantity": 20,
+    "price_per_unit_guide": {
+      "small_candle_branded":  "£8–10 per unit (MOQ 20)",
+      "medium_candle_branded": "£14–17 per unit (MOQ 20)",
+      "large_candle_branded":  "£25–28 per unit (MOQ 20)"
+    },
+    "setup_fee": "£50 one-time label/design setup fee",
+    "note": "Custom order pricing depends on quantity, vessel choice, and label complexity. Contact for a full quote."
+  }
+}

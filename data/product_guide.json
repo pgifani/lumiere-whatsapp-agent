@@ -1,0 +1,150 @@
+{
+  "business": {
+    "name": "Lumière & Co.",
+    "tagline": "Artisan Candles & Home Fragrance",
+    "location": "London, UK",
+    "founded": 2019,
+    "about": "Lumière & Co. is a London-based artisan candle and home fragrance brand. All products are hand-poured using natural soy wax, lead-free cotton wicks, and phthalate-free fragrance oils. We are cruelty-free, vegan-friendly, and committed to sustainable packaging.",
+    "contact": {
+      "whatsapp": "+44 7700 900123",
+      "email": "hello@lumiereandco.co.uk",
+      "website": "www.lumiereandco.co.uk",
+      "instagram": "@lumiereandco",
+      "hours": "Mon–Fri 9am–6pm, Sat 10am–4pm (GMT)"
+    }
+  },
+  "categories": [
+    {
+      "id": "CAT01",
+      "name": "Soy Wax Candles",
+      "description": "Hand-poured in small batches using 100% natural soy wax. Available in three sizes. Burn times vary by size. All candles come in a reusable glass vessel.",
+      "products": [
+        {
+          "sku": "CAN-SM",
+          "name": "Small Candle (100g)",
+          "burn_time": "20–25 hours",
+          "dimensions": "7cm H × 6cm W",
+          "wax": "100% natural soy wax",
+          "wick": "Single lead-free cotton wick",
+          "vessel": "Matte glass jar, reusable",
+          "available_scents": ["Lemon & Thyme", "Cedarwood & Amber", "Fresh Linen", "Rose & Oud", "Eucalyptus & Mint", "Vanilla Bean", "Sea Salt & Driftwood"]
+        },
+        {
+          "sku": "CAN-MD",
+          "name": "Medium Candle (220g)",
+          "burn_time": "45–50 hours",
+          "dimensions": "10cm H × 8cm W",
+          "wax": "100% natural soy wax",
+          "wick": "Double lead-free cotton wick",
+          "vessel": "Matte glass jar, reusable",
+          "available_scents": ["Lemon & Thyme", "Cedarwood & Amber", "Fresh Linen", "Rose & Oud", "Eucalyptus & Mint", "Vanilla Bean", "Sea Salt & Driftwood", "Bergamot & Neroli", "Tobacco & Leather"]
+        },
+        {
+          "sku": "CAN-LG",
+          "name": "Large Candle (400g)",
+          "burn_time": "80–90 hours",
+          "dimensions": "13cm H × 10cm W",
+          "wax": "100% natural soy wax",
+          "wick": "Triple lead-free cotton wick",
+          "vessel": "Matte glass jar with wooden lid, reusable",
+          "available_scents": ["Cedarwood & Amber", "Rose & Oud", "Vanilla Bean", "Bergamot & Neroli", "Tobacco & Leather", "Black Fig & Cassis"]
+        }
+      ]
+    },
+    {
+      "id": "CAT02",
+      "name": "Reed Diffusers",
+      "description": "Long-lasting home fragrance using natural rattan reeds and alcohol-free fragrance oil blends. Lasts 8–12 weeks depending on the number of reeds used.",
+      "products": [
+        {
+          "sku": "DIFF-100",
+          "name": "Reed Diffuser (100ml)",
+          "duration": "8–12 weeks",
+          "reeds_included": 8,
+          "vessel": "Frosted glass bottle with silver cap",
+          "available_scents": ["Lemon & Thyme", "Fresh Linen", "Rose & Oud", "Eucalyptus & Mint", "Bergamot & Neroli"]
+        },
+        {
+          "sku": "DIFF-200",
+          "name": "Reed Diffuser (200ml)",
+          "duration": "16–20 weeks",
+          "reeds_included": 10,
+          "vessel": "Frosted glass bottle with gold cap",
+          "available_scents": ["Rose & Oud", "Cedarwood & Amber", "Bergamot & Neroli", "Black Fig & Cassis"]
+        }
+      ]
+    },
+    {
+      "id": "CAT03",
+      "name": "Room & Linen Sprays",
+      "description": "Fast-acting, water-based room and linen sprays. Safe on most fabrics. No aerosol — pump spray bottle.",
+      "products": [
+        {
+          "sku": "SPRAY-100",
+          "name": "Room & Linen Spray (100ml)",
+          "bottle": "Recycled amber glass pump bottle",
+          "safe_for": "Linen, curtains, soft furnishings, air",
+          "available_scents": ["Fresh Linen", "Lavender & Chamomile", "Eucalyptus & Mint", "Lemon & Thyme", "Rose & Oud"]
+        }
+      ]
+    },
+    {
+      "id": "CAT04",
+      "name": "Wax Melts",
+      "description": "Scented wax melts designed for use with any standard wax melt burner. Each clamshell contains 6 individual segments. Strong scent throw.",
+      "products": [
+        {
+          "sku": "MELT-CLM",
+          "name": "Wax Melt Clamshell (50g)",
+          "segments": 6,
+          "burn_time_per_segment": "6–8 hours",
+          "available_scents": ["All scents available"]
+        }
+      ]
+    },
+    {
+      "id": "CAT05",
+      "name": "Gift Sets",
+      "description": "Curated gift sets, beautifully packaged in a signature Lumière & Co. gift box with tissue paper and a personalised message card option.",
+      "products": [
+        {
+          "sku": "GIFT-DUO",
+          "name": "Duo Candle Gift Set",
+          "contents": ["2 × Small Candle (100g)", "1 × Wax Melt Clamshell"],
+          "packaging": "Signature gift box, tissue paper, ribbon",
+          "personalisation": "Free message card included"
+        },
+        {
+          "sku": "GIFT-TRIO",
+          "name": "Trio Luxury Gift Set",
+          "contents": ["1 × Medium Candle (220g)", "1 × Reed Diffuser (100ml)", "1 × Room Spray (100ml)"],
+          "packaging": "Deluxe gift box, tissue paper, ribbon",
+          "personalisation": "Free message card included"
+        },
+        {
+          "sku": "GIFT-ULTIMATE",
+          "name": "Ultimate Home Fragrance Set",
+          "contents": ["1 × Large Candle (400g)", "1 × Reed Diffuser (200ml)", "1 × Room Spray (100ml)", "2 × Wax Melt Clamshell"],
+          "packaging": "Premium hamper box with shredded paper fill",
+          "personalisation": "Free message card + optional gift wrapping (+£5)"
+        }
+      ]
+    }
+  ],
+  "custom_orders": {
+    "available": true,
+    "minimum_quantity": 20,
+    "options": ["Custom scent blending", "Custom label/logo printing", "Bespoke colour vessels", "Custom message cards"],
+    "lead_time": "2–3 weeks",
+    "contact_for_quote": "hello@lumiereandco.co.uk or WhatsApp"
+  },
+  "sustainability": {
+    "wax": "100% natural soy wax (no paraffin)",
+    "wicks": "Lead-free, unbleached cotton",
+    "fragrance": "Phthalate-free fragrance oils",
+    "packaging": "FSC-certified cardboard, soy-based inks, no single-use plastic",
+    "vessels": "All glass vessels are reusable and recyclable",
+    "cruelty_free": true,
+    "vegan": true
+  }
+}
